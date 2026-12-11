@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02e18e269214ce54b83d795b74f1d0e8, type: 3}
+  m_Name: BattleAxe
+  m_EditorClassIdentifier: RpgInventory.Runtime::RpgInventory.ItemDefinition
+  id: battle_axe
+  displayName: Battle Axe
+  description: Needs both hands and a wide stance.
+  category: 0
+  icon: 2
+  iconColor: {r: 0.66, g: 0.68, b: 0.74, a: 1}
+  width: 2
+  height: 3
+  maxStack: 1
+  equipSlot: 1
+  twoHanded: 1
+  baseStats:
+  - stat: {fileID: 11400000, guid: 3bff96d00875e0b4ebc48478ececef5d, type: 2}
+    value: 16
+  restoreHealth: 0
+  baseValue: 48

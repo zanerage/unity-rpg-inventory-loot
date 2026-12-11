@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 899c71e0c2d61314e96838c9d0df7711, type: 3}
+  m_Name: Weapons
+  m_EditorClassIdentifier: RpgInventory.Runtime::RpgInventory.LootTable
+  guaranteed: []
+  minRolls: 1
+  maxRolls: 1
+  nothingWeight: 0
+  entries:
+  - item: {fileID: 11400000, guid: 4fd8975253426314fab4d0162fbdbdae, type: 2}
+    table: {fileID: 0}
+    weight: 30
+    minQuantity: 1
+    maxQuantity: 1
+  - item: {fileID: 11400000, guid: d14cc10731137714ea91bbf8c6c7dc50, type: 2}
+    table: {fileID: 0}
+    weight: 26
+    minQuantity: 1
+    maxQuantity: 1
+  - item: {fileID: 11400000, guid: fb8f10c62a842f94f9d15a8a72534ad8, type: 2}
+    table: {fileID: 0}
+    weight: 14
+    minQuantity: 1
+    maxQuantity: 1
+  - item: {fileID: 11400000, guid: 29f2e8e5efdff024ab99793364a39276, type: 2}
+    table: {fileID: 0}
+    weight: 14
+    minQuantity: 1
+    maxQuantity: 1
+  - item: {fileID: 11400000, guid: fde1caef05fa73647955c2e3c75b3b18, type: 2}
+    table: {fileID: 0}
+    weight: 16
+    minQuantity: 1
+    maxQuantity: 1
+  minGold: 0
+  maxGold: 0

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02e18e269214ce54b83d795b74f1d0e8, type: 3}
+  m_Name: HuntingBow
+  m_EditorClassIdentifier: RpgInventory.Runtime::RpgInventory.ItemDefinition
+  id: hunting_bow
+  displayName: Hunting Bow
+  description: Light, quick and quiet.
+  category: 0
+  icon: 4
+  iconColor: {r: 0.66, g: 0.46, b: 0.26, a: 1}
+  width: 2
+  height: 3
+  maxStack: 1
+  equipSlot: 1
+  twoHanded: 1
+  baseStats:
+  - stat: {fileID: 11400000, guid: 3bff96d00875e0b4ebc48478ececef5d, type: 2}
+    value: 11
+  - stat: {fileID: 11400000, guid: d04cdda97b9745145a3b280d59d07fdd, type: 2}
+    value: 15
+  restoreHealth: 0
+  baseValue: 42

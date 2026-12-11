@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 899c71e0c2d61314e96838c9d0df7711, type: 3}
+  m_Name: Gear
+  m_EditorClassIdentifier: RpgInventory.Runtime::RpgInventory.LootTable
+  guaranteed: []
+  minRolls: 1
+  maxRolls: 1
+  nothingWeight: 0
+  entries:
+  - item: {fileID: 0}
+    table: {fileID: 11400000, guid: 6178e674f9971004eb473d46cc02140c, type: 2}
+    weight: 40
+    minQuantity: 1
+    maxQuantity: 1
+  - item: {fileID: 0}
+    table: {fileID: 11400000, guid: 191215a7b93dcb641ba944ade7c8aefc, type: 2}
+    weight: 45
+    minQuantity: 1
+    maxQuantity: 1
+  - item: {fileID: 0}
+    table: {fileID: 11400000, guid: 6151c2a859e2c444da2795bf768ec586, type: 2}
+    weight: 15
+    minQuantity: 1
+    maxQuantity: 1
+  minGold: 0
+  maxGold: 0

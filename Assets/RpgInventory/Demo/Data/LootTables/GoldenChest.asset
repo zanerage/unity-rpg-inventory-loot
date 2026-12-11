@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 899c71e0c2d61314e96838c9d0df7711, type: 3}
+  m_Name: GoldenChest
+  m_EditorClassIdentifier: RpgInventory.Runtime::RpgInventory.LootTable
+  guaranteed:
+  - item: {fileID: 0}
+    table: {fileID: 11400000, guid: e97fbabdbe9a22d4fb6a360e98667f2c, type: 2}
+    weight: 0
+    minQuantity: 2
+    maxQuantity: 2
+  - item: {fileID: 11400000, guid: a1dc8f20d5551614a92563ed29d27b7e, type: 2}
+    table: {fileID: 0}
+    weight: 0
+    minQuantity: 1
+    maxQuantity: 1
+  minRolls: 3
+  maxRolls: 4
+  nothingWeight: 0
+  entries:
+  - item: {fileID: 0}
+    table: {fileID: 11400000, guid: e97fbabdbe9a22d4fb6a360e98667f2c, type: 2}
+    weight: 60
+    minQuantity: 1
+    maxQuantity: 1
+  - item: {fileID: 0}
+    table: {fileID: 11400000, guid: 400f36e8db7b2e549b506beeb5ab105f, type: 2}
+    weight: 20
+    minQuantity: 1
+    maxQuantity: 1
+  - item: {fileID: 0}
+    table: {fileID: 11400000, guid: e2917c0e23219834db5ba220916fce92, type: 2}
+    weight: 20
+    minQuantity: 1
+    maxQuantity: 1
+  minGold: 60
+  maxGold: 120

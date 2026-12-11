@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 899c71e0c2d61314e96838c9d0df7711, type: 3}
+  m_Name: Materials
+  m_EditorClassIdentifier: RpgInventory.Runtime::RpgInventory.LootTable
+  guaranteed: []
+  minRolls: 1
+  maxRolls: 1
+  nothingWeight: 0
+  entries:
+  - item: {fileID: 11400000, guid: a0d99a04df1a4d8458ccaa63250f7494, type: 2}
+    table: {fileID: 0}
+    weight: 30
+    minQuantity: 2
+    maxQuantity: 4
+  - item: {fileID: 11400000, guid: e2191b94cf85acb45ab6e2f1a8cd12fe, type: 2}
+    table: {fileID: 0}
+    weight: 25
+    minQuantity: 1
+    maxQuantity: 3
+  - item: {fileID: 11400000, guid: 360b3e4c41b756a469a01fd01940d2a3, type: 2}
+    table: {fileID: 0}
+    weight: 20
+    minQuantity: 1
+    maxQuantity: 2
+  - item: {fileID: 11400000, guid: 7bcaf09cb8b39d54f835d14f9ebefa06, type: 2}
+    table: {fileID: 0}
+    weight: 22
+    minQuantity: 1
+    maxQuantity: 3
+  - item: {fileID: 11400000, guid: a1dc8f20d5551614a92563ed29d27b7e, type: 2}
+    table: {fileID: 0}
+    weight: 3
+    minQuantity: 1
+    maxQuantity: 1
+  minGold: 0
+  maxGold: 0

@@ -1,0 +1,68 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="Game.uss" />
+    <ui:VisualElement name="root" class="root" picking-mode="Ignore">
+        <ui:VisualElement name="world-layer" class="world-layer" picking-mode="Ignore" />
+        <ui:VisualElement name="hud" class="hud" picking-mode="Ignore">
+            <ui:VisualElement class="vitals" picking-mode="Ignore">
+                <ui:VisualElement class="health-bar" picking-mode="Ignore">
+                    <ui:VisualElement name="health-fill" class="health-fill" picking-mode="Ignore" />
+                    <ui:Label name="health-label" class="health-label" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:Label name="gold-label" class="gold-label" text="0 gold" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:VisualElement class="controls" picking-mode="Ignore">
+                <ui:Label class="controls-title" text="CONTROLS" picking-mode="Ignore" />
+                <ui:Label class="controls-line" text="WASD  move" picking-mode="Ignore" />
+                <ui:Label class="controls-line" text="E  open chests and stations" picking-mode="Ignore" />
+                <ui:Label class="controls-line" text="Space / LMB  hit the goblin" picking-mode="Ignore" />
+                <ui:Label class="controls-line" text="I / Tab  inventory" picking-mode="Ignore" />
+                <ui:Label class="controls-line" text="Walk over or click loot to pick it up" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:VisualElement name="feed" class="feed" picking-mode="Ignore" />
+            <ui:Label name="prompt" class="prompt" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement name="screen" class="screen">
+            <ui:VisualElement class="screen-row" picking-mode="Ignore">
+                <ui:VisualElement name="side-panel" class="panel panel--side">
+                    <ui:VisualElement class="tabs">
+                        <ui:Button name="tab-stash" class="tab" text="Stash" />
+                        <ui:Button name="tab-crafting" class="tab" text="Crafting" />
+                        <ui:Button name="tab-vendor" class="tab" text="Vendor" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="stash-page" class="page">
+                        <ui:VisualElement name="stash-grid" class="grid-frame" />
+                        <ui:Label class="hint" text="Shared storage. Drag items in, or Ctrl-click to move them over." />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="crafting-page" class="page">
+                        <ui:ScrollView name="recipe-list" class="recipe-list" />
+                        <ui:Label class="hint" text="Recipes use materials from your backpack." />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="vendor-page" class="page">
+                        <ui:VisualElement name="vendor-grid" class="grid-frame" />
+                        <ui:Label class="hint" text="Drag to your backpack or right-click to buy. Drop items here or Ctrl-click to sell." />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="character-panel" class="panel panel--character">
+                    <ui:Label class="panel-title" text="CHARACTER" />
+                    <ui:VisualElement name="paper-doll" class="paper-doll" />
+                    <ui:VisualElement name="stats" class="stats" />
+                </ui:VisualElement>
+                <ui:VisualElement name="bag-panel" class="panel panel--bag">
+                    <ui:Label class="panel-title" text="BACKPACK" />
+                    <ui:VisualElement name="bag-grid" class="grid-frame" />
+                    <ui:VisualElement class="bag-footer">
+                        <ui:Label name="bag-gold" class="bag-gold" text="0 gold" />
+                        <ui:VisualElement class="bag-buttons">
+                            <ui:Button name="sort-button" class="small-button" text="Sort" />
+                            <ui:Button name="save-button" class="small-button" text="Save" />
+                            <ui:Button name="load-button" class="small-button" text="Load" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:Label class="hint" text="Drag to move, R or right-click rotates while dragging. Right-click equips or uses. Shift-click splits a stack. Drop outside the panels to discard." />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="drag-layer" class="drag-layer" picking-mode="Ignore" />
+        <ui:VisualElement name="tooltip" class="tooltip" picking-mode="Ignore" />
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bb54c6a9d246e04e9dbd5062f45e19d, type: 3}
+  m_Name: StitchLeatherBoots
+  m_EditorClassIdentifier: RpgInventory.Runtime::RpgInventory.CraftingRecipe
+  displayName: Stitch Leather Boots
+  ingredients:
+  - item: {fileID: 11400000, guid: e2191b94cf85acb45ab6e2f1a8cd12fe, type: 2}
+    count: 4
+  goldCost: 0
+  output: {fileID: 11400000, guid: 3051e8b2ea7795845a7908cfbbefcf88, type: 2}
+  outputCount: 1
+  outputItemLevel: 8
+  minimumRarity: {fileID: 0}

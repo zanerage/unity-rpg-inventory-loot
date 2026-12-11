@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763cd6fafeb0ee943957d20eea2a0957, type: 3}
+  m_Name: PrefixLucky
+  m_EditorClassIdentifier: RpgInventory.Runtime::RpgInventory.AffixDefinition
+  id: lucky
+  kind: 0
+  label: Lucky
+  stat: {fileID: 11400000, guid: dc51934468b45c34a89674652b36fdea, type: 2}
+  wholeNumbers: 1
+  tiers:
+  - minItemLevel: 1
+    minValue: 5
+    maxValue: 10
+  - minItemLevel: 8
+    minValue: 12
+    maxValue: 18
+  - minItemLevel: 16
+    minValue: 20
+    maxValue: 30
+  weight: 0.6
+  allowedCategories: 06000000070000000200000004000000

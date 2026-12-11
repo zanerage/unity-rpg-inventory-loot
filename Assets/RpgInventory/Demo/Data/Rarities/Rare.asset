@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4a552e6922416649a8b783fc01c7bf8, type: 3}
+  m_Name: Rare
+  m_EditorClassIdentifier: RpgInventory.Runtime::RpgInventory.Rarity
+  id: rare
+  displayName: Rare
+  color: {r: 1, g: 0.86, b: 0.3, a: 1}
+  tier: 2
+  weight: 9
+  minAffixes: 3
+  maxAffixes: 4
+  statMultiplier: 1.25
+  valueMultiplier: 4

@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 899c71e0c2d61314e96838c9d0df7711, type: 3}
+  m_Name: Armor
+  m_EditorClassIdentifier: RpgInventory.Runtime::RpgInventory.LootTable
+  guaranteed: []
+  minRolls: 1
+  maxRolls: 1
+  nothingWeight: 0
+  entries:
+  - item: {fileID: 11400000, guid: aea4630ae923bf44c96b85da0f4bff0f, type: 2}
+    table: {fileID: 0}
+    weight: 18
+    minQuantity: 1
+    maxQuantity: 1
+  - item: {fileID: 11400000, guid: deceb4fb1e3555642b8d1bd58056d97d, type: 2}
+    table: {fileID: 0}
+    weight: 14
+    minQuantity: 1
+    maxQuantity: 1
+  - item: {fileID: 11400000, guid: bcdcbefbdf28d82428c615381f542b61, type: 2}
+    table: {fileID: 0}
+    weight: 16
+    minQuantity: 1
+    maxQuantity: 1
+  - item: {fileID: 11400000, guid: 946063609df41ca4eb1ce07e0cbaa80f, type: 2}
+    table: {fileID: 0}
+    weight: 10
+    minQuantity: 1
+    maxQuantity: 1
+  - item: {fileID: 11400000, guid: 30d4a9340fb45dd409e667f480ca64a6, type: 2}
+    table: {fileID: 0}
+    weight: 16
+    minQuantity: 1
+    maxQuantity: 1
+  - item: {fileID: 11400000, guid: 3051e8b2ea7795845a7908cfbbefcf88, type: 2}
+    table: {fileID: 0}
+    weight: 16
+    minQuantity: 1
+    maxQuantity: 1
+  - item: {fileID: 11400000, guid: e105e36a4defa3c4181be039b86608ce, type: 2}
+    table: {fileID: 0}
+    weight: 14
+    minQuantity: 1
+    maxQuantity: 1
+  minGold: 0
+  maxGold: 0
